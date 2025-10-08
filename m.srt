@@ -1,0 +1,321 @@
+1
+00:00:04,382 --> 00:00:08,762
+narrator : In the village of Valliyoor Kunnu, there lived a farmer named Damu.
+Gender : Female
+Pitch: Normal
+Emotion: Calm, informative
+
+2
+00:00:20,402 --> 00:00:28,452
+narrator : Everyone in the village liked Damu, who was hardworking and had a good heart to help everyone.
+Gender : Female
+Pitch: Normal
+Emotion: Calm, informative
+
+3
+00:00:30,132 --> 00:00:35,482
+narrator : Damu lived in a small house with his wife and two intelligent children.
+Gender : Female
+Pitch: Normal
+Emotion: Calm, informative
+
+4
+00:00:48,062 --> 00:00:59,432
+narrator : Damu and his family lived on the money they earned by cultivating vegetables in their nearby garden and selling them in a market a little far away.
+Gender : Female
+Pitch: Normal
+Emotion: Calm, informative
+
+5
+00:01:01,522 --> 00:01:09,972
+narrator : It was a delight to watch Damu happily working in the garden with his wife and children.
+Gender : Female
+Pitch: Normal
+Emotion: Calm, warm
+
+6
+00:01:12,339 --> 00:01:14,639
+child1 : Dad, I'll pluck the lady's finger.
+Gender : Male
+Pitch: High
+Emotion: Enthusiastic, eager
+
+7
+00:01:16,149 --> 00:01:18,239
+child2 : I'm the one who's plucking the ivy gourd.
+Gender : Male
+Pitch: High
+Emotion: Playful, assertive
+
+8
+00:01:23,279 --> 00:01:28,439
+damu : The snake gourd is just maturing, okay? We can pluck that next week.
+Gender : Male
+Pitch: Normal
+Emotion: Calm, guiding
+
+9
+00:01:30,419 --> 00:01:33,409
+wife : Children, be careful, don't slip and fall.
+Gender : Female
+Pitch: Normal
+Emotion: Concerned
+
+10
+00:01:42,349 --> 01:48.339
+children : Lady's finger, beans, ivy gourd, pumpkin, snake gourd, ash gourd.
+Gender : Male
+Pitch: High
+Emotion: Playful, chanting
+
+11
+00:01:52,929 --> 00:01:57,659
+damu : Coconut, mango, lemon, come and buy, folks!
+Gender : Male
+Pitch: Normal
+Emotion: Playful, enthusiastic (mocking a vendor)
+
+12
+00:02:04,539 --> 00:02:07,459
+child1 : Dad, don't forget to buy the book I told you about.
+Gender : Male
+Pitch: High
+Emotion: Requesting, slightly demanding
+
+13
+00:02:09,309 --> 00:02:11.289
+child2 : Dad, and my color pencils too.
+Gender : Male
+Pitch: High
+Emotion: Requesting, eager
+
+14
+00:02:13,339 --> 00:02:16,899
+damu : No, I won't forget, I'll buy everything and bring it, okay?
+Gender : Male
+Pitch: Normal
+Emotion: Assuring, loving
+
+15
+00:02:18,809 --> 00:02:19,499
+children : Tata!
+Gender : Male
+Pitch: High
+Emotion: Happy, farewell
+
+16
+00:02:33,419 --> 00:02:35,469
+damu : What's wrong? Did you get scared?
+Gender : Male
+Pitch: Normal
+Emotion: Playful, teasing
+
+17
+00:02:35,849 --> 00:02:38,299
+damu : Now come down, take your time.
+Gender : Male
+Pitch: Normal
+Emotion: Playful, reassuring
+
+18
+00:02:58,339 --> 00:03:03,249
+narrator : Soon, Damu reached the market with his vegetables.
+Gender : Female
+Pitch: Normal
+Emotion: Calm, informative
+
+19
+00:03:06,589 --> 00:03:11,239
+narrator : Damu regularly sells his vegetables at Mathayi's shop.
+Gender : Female
+Pitch: Normal
+Emotion: Calm, informative
+
+20
+00:03:14,009 --> 00:03:16,189
+mathayi : How are you, Damu? Are you well?
+Gender : Male
+Pitch: Normal
+Emotion: Friendly, inquiring
+
+21
+00:03:17,439 --> 00:03:18,669
+damu : I'm well, Mathayi Chetta (elder brother).
+Gender : Male
+Pitch: Normal
+Emotion: Friendly, polite
+
+22
+00:03:20,919 --> 03:27,429
+mathayi : Everyone who buys says that the vegetables Damu brings are very tasty.
+Gender : Male
+Pitch: Normal
+Emotion: Appreciative, supportive
+
+23
+00:03:28,279 --> 03:35,099
+damu : Chetta, I never use chemical fertilizers for my vegetables. Instead, I use organic fertilizers.
+Gender : Male
+Pitch: Normal
+Emotion: Proud, explaining
+
+24
+00:03:37,769 --> 03:43,199
+mathayi : Anyway, because of Damu's vegetables, my business here has also started to grow.
+Gender : Male
+Pitch: Normal
+Emotion: Happy, grateful
+
+25
+00:03:44,029 --> 03:47.459
+damu : If you sell good products, more people will come to buy.
+Gender : Male
+Pitch: Normal
+Emotion: Wise, observational
+
+26
+00:03:47,889 --> 03:48.749
+mathayi : Yes, yes.
+Gender : Male
+Pitch: Normal
+Emotion: Agreeing
+
+27
+04:07.499 --> 04:15.359
+narrator : For everyone traveling to and from the market, this forest path between the town and the village is a nightmare.
+Gender : Female
+Pitch: Normal
+Emotion: Calm, informative, slightly ominous
+
+28
+04:16.829 --> 04:24.479
+narrator : But for Damu, who has been driving his jeep on this road for years, every nook and corner of this forest path is well-known.
+Gender : Female
+Pitch: Normal
+Emotion: Calm, informative
+
+29
+04:35.469 --> 04:38.259
+damu : I don't understand what this (elephant) wants in the middle of the road.
+Gender : Male
+Pitch: Normal
+Emotion: Confused, cautious
+
+30
+04:40.409 --> 04:43.089
+damu : Oh no, it's coming towards the vehicle!
+Gender : Male
+Pitch: Slightly higher
+Emotion: Alarmed, worried
+
+31
+04:52.129 --> 04:54.409
+damu : Tears are flowing from the elephant's eyes.
+Gender : Male
+Pitch: Normal
+Emotion: Observational, concerned
+
+32
+04:55.209 --> 04:58.339
+damu : Alright, let whatever comes, come. Let me get down and check.
+Gender : Male
+Pitch: Normal
+Emotion: Resolute, brave
+
+33
+05:11.589 --> 05:14.339
+damu : It seems like there's some problem.
+Gender : Male
+Pitch: Normal
+Emotion: Concerned, observant
+
+34
+05:15.119 --> 05:19.469
+damu : From its expression, it seems to be calling me for some help.
+Gender : Male
+Pitch: Normal
+Emotion: Empathetic, wondering
+
+35
+05:21.369 --> 05:23.699
+damu : Anyway, let me go and check.
+Gender : Male
+Pitch: Normal
+Emotion: Determined
+
+36
+05:35.399 --> 05:37.899
+damu : Where is it taking me?
+Gender : Male
+Pitch: Normal
+Emotion: Curious, slightly puzzled
+
+37
+05:55.439 --> 05:59.279
+damu : Oh no, the poor baby elephant is lying in a pit!
+Gender : Male
+Pitch: Higher
+Emotion: Alarmed, sympathetic
+
+38
+06:00.329 --> 06:02.399
+damu : Which villain did this cruel act?
+Gender : Male
+Pitch: Normal, strong
+Emotion: Angry, distressed
+
+39
+06:03.959 --> 06:06.879
+damu : Now I understand why you brought me here.
+Gender : Male
+Pitch: Normal
+Emotion: Understanding, determined
+
+40
+06:07.199 --> 06:09.169
+damu : I will definitely help you.
+Gender : Male
+Pitch: Normal, firm
+Emotion: Reassuring, determined
+
+41
+06:10.299 --> 06:12.639
+damu : You stay here, I'll go and come back immediately.
+Gender : Male
+Pitch: Normal
+Emotion: Instructing, urgent, reassuring
+
+42
+06:28.719 --> 06:35.259
+narrator : To rescue the trapped baby elephant, Damu quickly returned with the forest rangers.
+Gender : Female
+Pitch: Normal
+Emotion: Calm, informative
+
+43
+06:37.339 --> 06:38.309
+helper : Don't worry, okay?
+Gender : Male
+Pitch: Normal
+Emotion: Reassuring
+
+44
+06:39.269 --> 06:40.599
+helper : We can save the baby elephant now.
+Gender : Male
+Pitch: Normal
+Emotion: Confident, reassuring
+
+45
+07:40.069 --> 07:44.759
+narrator : Damu, this land needs people like you who recognize and do good deeds.
+Gender : Female
+Pitch: Normal
+Emotion: Serious, appreciative
+
+46
+07:45.339 --> 07:48.359
+narrator : May your actions be an example for everyone.
+Gender : Female
+Pitch: Normal
+Emotion: Hopeful, inspiring

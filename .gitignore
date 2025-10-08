@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+.eggs/
+
+# Virtual environments
+venv/
+.env/
+.env.*
+env/
+ENV/
+
+# VSCode
+.vscode/
+.settings/
+
+# Mac
+.DS_Store
+
+# Logs
+*.log
+
+# Audio outputs and large files
+outputs/
+*.wav
+final*.wav
+
+# Temp files
+*.tmp
+*.swp
+*~
+
+# Package managers
+pip-wheel-metadata/
+build/
+dist/
+
+# Python test / coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
