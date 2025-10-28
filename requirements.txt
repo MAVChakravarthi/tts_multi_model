@@ -1,0 +1,16 @@
+# Python version 3.10
+ffmpeg
+pydub
+srt
+numpy
+scipy
+soundfile
+librosa
+pyrubberband
+pysrt
+edge-tts
+torch
+torchaudio
+pyannote.audio
+praat-parselmouth
+transformers
