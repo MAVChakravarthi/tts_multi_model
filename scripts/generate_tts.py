@@ -99,7 +99,9 @@ class TTSGenerator:
             segments.append((start, end, out_path))
 
         # Save clips log
-        with open(os.path.join(out_dir, "clips_logs.txt"), "w", encoding="utf-8") as f:
+        print(f"================== langauge: {self.language} ==================")
+        clips_name = f"{self.language.name.lower()}_clips_logs.txt"
+        with open(os.path.join(out_dir, clips_name), "w", encoding="utf-8") as f:
             json.dump(clips_log, f, ensure_ascii=False, indent=2)
         print(f"Clips log saved to {os.path.join(out_dir, 'clips_logs.txt')}")
 
@@ -166,6 +168,8 @@ class TTSGenerator:
             print(f"Failed to save final audio: {e}")
             if task_id:
                 requests.post(self.callback_url, data={"task_id": task_id, "status": "failed", "error": str(e)})
+        
+        return final_file
 
 
 
